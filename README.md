@@ -1,4 +1,4 @@
-# Modelo Híbrido CNN-LSTM con Filtrado de Movimiento para Detección de Anomalías Cardíacas en Edge Computing (TinyML)
+# Modelo Híbrido CNN-LSTM con Filtrado de Movimiento para Detección de Anomalías Cardíacas en Edge Computing ((TinyML))
 
 Repositorio oficial del proyecto de investigación aplicada en Inteligencia Artificial Biomédica, Procesamiento Digital de Señales (DSP) y TinyML:
 > **"Modelo híbrido CNN-LSTM con filtrado de movimiento para la detección temprana de anomalías en signos vitales en pacientes con riesgo cardíaco en el Centro de Salud Atusparia, Chiclayo"**
